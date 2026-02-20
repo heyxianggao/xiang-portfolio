@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "ai-itsm",
+    "title": "AI ITSM",
+    "role": "Product Design Lead",
+    "timeline": "8 weeks",
+    "heroSummary": "Reframed IT ticket handling around confidence-based automation and transparent handoffs.",
+    "sections": [
+      {
+        "type": "intro",
+        "heading": "Challenge",
+        "body": "Teams were losing trust in automation because they could not see why a recommendation appeared. We needed faster triage without black-box behavior."
+      },
+      {
+        "type": "stats",
+        "heading": "Outcomes",
+        "items": [
+          { "label": "Median triage time", "value": "-37%" },
+          { "label": "Escalation rate", "value": "-22%" },
+          { "label": "Agent acceptance", "value": "+31%" }
+        ]
+      },
+      {
+        "type": "timeline",
+        "heading": "Process",
+        "steps": [
+          {
+            "title": "Map confidence points",
+            "detail": "Identified exactly where model certainty should be shown versus hidden."
+          },
+          {
+            "title": "Prototype handoff moments",
+            "detail": "Built handoff patterns where humans could override with one click."
+          },
+          {
+            "title": "Instrument and iterate",
+            "detail": "Tracked acceptance and correction events to tune UX language."
+          }
+        ]
+      },
+      {
+        "type": "mermaid",
+        "heading": "Automation Flow",
+        "chart": "flowchart LR\n    A[Ticket Ingestion] --> B[Intent + Priority Classifier]\n    B --> C{Confidence >= Threshold?}\n    C -- Yes --> D[Auto-Route + Draft Response]\n    C -- No --> E[Human Triage Queue]\n    D --> F[Agent Review]\n    E --> F\n    F --> G[Resolved + Feedback Logged]",
+        "caption": "This section is template-ready for your animated flow visuals."
+      },
+      {
+        "type": "reflection",
+        "heading": "Reflection",
+        "body": "The most valuable design move was making model confidence legible. Once teams could see confidence and fallback behavior, adoption increased naturally."
+      }
+    ]
+  }
+]

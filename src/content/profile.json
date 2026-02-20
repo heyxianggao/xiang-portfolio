@@ -1,0 +1,13 @@
+{
+  "name": "Xiang Gao",
+  "location": "Vancouver",
+  "summary": "Designer and builder working across product, brand, and marketing. Interested in craft, technology, and culture.",
+  "email": "heyxianggao@gmail.com",
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "Projects", "href": "/projects" },
+    { "label": "Writing", "href": "/writing" },
+    { "label": "About", "href": "/about" },
+    { "label": "Contact", "href": "/contact" }
+  ]
+}

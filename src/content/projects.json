@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "stripe-growth-surface",
+    "name": "Stripe",
+    "year": "2024",
+    "blurb": "A conversion-focused redesign for a growth-facing product surface.",
+    "tags": ["Product Design", "Experiments", "Systems"]
+  },
+  {
+    "slug": "ai-itsm",
+    "name": "AI ITSM",
+    "year": "2025",
+    "blurb": "Designed an AI-assisted IT service workflow with transparent automation handoffs.",
+    "tags": ["AI", "Workflow", "Enterprise"]
+  },
+  {
+    "slug": "ai-home-services",
+    "name": "AI Home Services",
+    "year": "2025",
+    "blurb": "Crafted a booking and operations experience for local home service teams.",
+    "tags": ["Marketplace", "Brand", "Operations"]
+  }
+]
